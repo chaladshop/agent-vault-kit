@@ -59,15 +59,19 @@ Exposes 3 deterministic zero-leak tools:
 
 ---
 
-## What's Inside the Optional Pro Self-Hosted Kit (`$29` · `$0/mo` Infra)
+## What's Inside the Optional Pro Self-Hosted Kit (`$29` · `$23.20` w/ `LAUNCH20` · `$0/mo` Infra)
+
+![agent-vault-kit Pro Self-Hosted Web Vault (synthetic demo fixture)](docs/preview-vault-dark.png)
+
+*Real screenshot of the self-hosted Web Vault UI included in `agent-vault-kit-pro-v1.0.0.zip` (`24` files · `90.4 KB` · `5,901` LOC · synthetic demo fixture `demo@acme.dev`).*
 
 - **Cloudflare Workers + D1 Edge Backend:** AES-256-GCM encrypted browser cookie & mobile device fingerprint storage with AAD account binding
 - **Google Cloud Secret Manager + Supabase RLS Integration:** Fail-closed per-account & per-provider access control (`Password` / `Email OTP Reset` / `Google` / `GitHub`), RFC 6238 Admin 2FA (`HTTP 428` gate + 8 recovery codes), and stealth no-index login portal
 - **Chrome / Edge / Kiwi Mobile Manifest V3 Extension:** 1-click capture of all cookies (`HttpOnly`/`Secure`) + WebGL/screen/timezone/UA fingerprint directly into your vault
 - **Native Android Companion App Source (Java / Android SDK 34):** 1-tap hardware fingerprint reader + built-in WebView cookie capture + build script
-- **10-Minute `PRO_QUICKSTART.md` Deployment Guide**
+- **10-Minute `PRO_QUICKSTART.md` Deployment Guide** · **14-day no-questions refund (`support@chaladshop.store`)**
 
-👉 **[Get the Pro Kit ($29 — 20% off with `LAUNCH20`)](https://buy.stripe.com/dRmfZg42VcqccmKc0EcjS0b)** · **[All 10 Tools Storefront](https://www.chaladshop.store)**
+👉 **[Buy Self-Hosted Vault Kit ($29 — $23.20 with `LAUNCH20`)](https://buy.stripe.com/dRmfZg42VcqccmKc0EcjS0b)** · **[All 10 Pro Packs Bundle ($39 — $31.20 w/ `LAUNCH20`, $3.12/tool)](https://buy.stripe.com/4gM7sK0QJ4XKbiG2q4cjS02)** · **[Live Storefront & Exact SHA-256 Manifest](https://www.chaladshop.store)**
 
 ## License
 
