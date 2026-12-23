@@ -1,0 +1,9 @@
+{
+  "name": "agent-vault-kit",
+  "version": "1.0.0",
+  "description": "Local-first Zero-Trust Credential, 2FA (TOTP), & Session Utilities + stdio MCP Server for AI Agents",
+  "license": "MIT",
+  "skills": [
+    "./skills/agent-vault-kit"
+  ]
+}
