@@ -1,5 +1,7 @@
 # agent-vault-kit
 
+[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-agent--vault--kit-DA552F?logo=producthunt&logoColor=white)](https://www.producthunt.com/products/agent-vault-kit)
+
 ![agent-vault-kit live terminal demo](https://www.chaladshop.store/demos/media/demo-agent-vault-kit.gif)
 
 **Local-first Zero-Trust Credential, 2FA (TOTP), & Session Utilities + stdio MCP Server for AI Agents.**
