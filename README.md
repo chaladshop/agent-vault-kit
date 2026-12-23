@@ -2,7 +2,9 @@
 
 [![Product Hunt](https://img.shields.io/badge/Product%20Hunt-agent--vault--kit-DA552F?logo=producthunt&logoColor=white)](https://www.producthunt.com/products/agent-vault-kit)
 
-![agent-vault-kit live terminal demo](https://www.chaladshop.store/demos/media/demo-agent-vault-kit.gif)
+[![agent-vault-kit 29s narrated HD demo](https://www.chaladshop.store/demos/media/demo-agent-vault-kit.gif)](https://www.chaladshop.store/demos/media/demo-agent-vault-kit.mp4)
+
+> 🎬 **[Watch the 29-second narrated 1280×720 HD demo (with audio) ↗](https://www.chaladshop.store/demos/media/demo-agent-vault-kit.mp4)** · **[Live Storefront & SHA-256 Manifest](https://www.chaladshop.store/)**
 
 **Local-first Zero-Trust Credential, 2FA (TOTP), & Session Utilities + stdio MCP Server for AI Agents.**
 
