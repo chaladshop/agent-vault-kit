@@ -1,5 +1,7 @@
 # agent-vault-kit
 
+![agent-vault-kit live terminal demo](https://www.chaladshop.store/demos/media/demo-agent-vault-kit.gif)
+
 **Local-first Zero-Trust Credential, 2FA (TOTP), & Session Utilities + stdio MCP Server for AI Agents.**
 
 Run offline RFC 6238 2FA codes, PBKDF2-SHA256 password hashing, human-like persona generation, and multi-format browser cookie parsing (`JSON` / `Playwright` / `EditThisCookie` / `Netscape cookies.txt` / `Cookie:` header) with **zero dependencies** and **zero third-party web tools**.
