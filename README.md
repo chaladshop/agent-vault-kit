@@ -1,6 +1,6 @@
 # agent-vault-kit
 
-[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-agent--vault--kit-DA552F?logo=producthunt&logoColor=white)](https://www.producthunt.com/products/agent-vault-kit)
+[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-agent--vault--kit-DA552F?logo=producthunt&logoColor=white)](https://www.producthunt.com/products/agent-vault-kit) [![CI](https://github.com/chaladshop/agent-vault-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/chaladshop/agent-vault-kit/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-store.chaladshop.www%2Fai--tools-0f172a)](https://registry.modelcontextprotocol.io/v0/servers?search=chaladshop)
 
 [![agent-vault-kit 29s narrated HD demo](https://www.chaladshop.store/demos/media/demo-agent-vault-kit.gif)](https://www.chaladshop.store/demos/media/demo-agent-vault-kit.mp4)
 
@@ -14,6 +14,31 @@ Run offline RFC 6238 2FA codes, PBKDF2-SHA256 password hashing, human-like perso
 > Upgrade to the **[agent-vault-kit Pro Self-Hosted Kit ($29 one-time)](https://buy.stripe.com/dRmfZg42VcqccmKc0EcjS0b)** — or get **all 10 Pro Packs in the [All-Access Bundle ($39)](https://buy.stripe.com/4gM7sK0QJ4XKbiG2q4cjS02)**. Use code **`LAUNCH20`** at Stripe Checkout for **20% OFF**.
 
 ---
+
+<!-- LIVE-MCP-START -->
+## Try Live MCP (Zero Install)
+
+Test the hosted Chaladshop MCP server directly in Claude Code, Cursor, or any Streamable HTTP MCP client — **no local install required** (listed in the [Official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=chaladshop) as `store.chaladshop.www/ai-tools`):
+
+```bash
+claude mcp add --transport http chaladshop https://www.chaladshop.store/mcp
+```
+
+Or add to your Cursor / MCP client config (`https://www.chaladshop.store/mcp`, Streamable HTTP):
+
+```json
+{
+  "mcpServers": {
+    "chaladshop": {
+      "type": "http",
+      "url": "https://www.chaladshop.store/mcp"
+    }
+  }
+}
+```
+
+Hosted tools: `estimate_context_tokens`, `audit_skill_markdown`, `calculate_storefront_fees`, `list_chaladshop_mit_tools`.
+<!-- LIVE-MCP-END -->
 
 ## Install as an AI Agent Skill (Claude Code, Cursor, Gemini CLI, Hermes)
 
@@ -82,3 +107,7 @@ Exposes 3 deterministic zero-leak tools:
 ## License
 
 MIT © 2026 [Chaladshop AI Tools](https://www.chaladshop.store)
+
+---
+
+If this saves you time or fees, a star helps other developers find it.
